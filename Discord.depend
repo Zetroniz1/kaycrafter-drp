@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1783949746 source:c:\users\admin\documents\steamchat\discord\main.cpp
+	<windows.h>
+	<string>
+	<chrono>
+	<sstream>
+
+1783950858 source:c:\users\admin\documents\steamchat\discord\rpc.cpp
+	<string>
+	<chrono>
+	<sstream>
+
